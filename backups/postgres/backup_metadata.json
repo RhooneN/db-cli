@@ -1,0 +1,37 @@
+{
+  "backups/postgres/20260411_110417": {
+    "type": "full",
+    "timestamp": "2026-04-11T11:04:17.340218",
+    "checksum": "de81c50e477a9dc2f79b71b58eacd336222c29d138777d0134848f71201269e2"
+  },
+  "backups/postgres/20260411_113558": {
+    "type": "full",
+    "timestamp": "2026-04-11T11:35:58.625621",
+    "checksum": "b86e9f11d9cc8be7fcce87d050716977275222340a21a60736c62924f438125b"
+  },
+  "backups/postgres/20260412_072829": {
+    "type": "full",
+    "timestamp": "2026-04-12T07:28:29.564238",
+    "checksum": "2485b37a2cdcc1f40990659e78b968b5ca6a96618300042dfa786bc347d1af2a"
+  },
+  "backups/postgres/20260413_085451.dump": {
+    "type": "full",
+    "timestamp": "2026-04-13T08:54:51.225837",
+    "checksum": "5264ee12353825d2cacfefe630a54d7978ca7aa2fa37123405452b138364a8f4",
+    "file": "backups/postgres/20260413_085451.dump"
+  },
+  "backups/postgres/20260413_234457.dump": {
+    "type": "full",
+    "timestamp": "2026-04-13T23:44:57.995585",
+    "checksum": "86d6d87f684bcb99204b9bb2de22603cae227e7a7214869ea7d0cadf49a869a1",
+    "file": "backups/postgres/20260413_234457.dump",
+    "db_type": "postgres"
+  },
+  "backups/postgres/20260414_115255.dump": {
+    "type": "full",
+    "timestamp": "2026-04-14T11:52:55.057121",
+    "checksum": "922d9725f1aa136075bcd2890e25bbd5c4f44af4e68e5a6c5a551ec0d9120f8f",
+    "file": "backups/postgres/20260414_115255.dump",
+    "db_type": "postgres"
+  }
+}

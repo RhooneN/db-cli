@@ -20,21 +20,41 @@ indent_mode=2
 [project]
 name=Database
 base_path=/home/rhoone/Desktop/dev/Database
+description=
 
 [long line marker]
 long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=7
-FILE_NAME_0=0;None;0;EUTF-8;1;1;0;%2Ftmp%2Fgis_5T27M3.py;0;4
-FILE_NAME_1=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Futils%2Fvalidation.py;0;4
-FILE_NAME_2=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Futils%2Flogging.py;0;4
-FILE_NAME_3=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2Fbase.py;0;4
-FILE_NAME_4=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fdb.py;0;4
-FILE_NAME_5=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fdatabase-backup-implementation%20%281%29.py;0;4
-FILE_NAME_6=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fcore%2Fsecurity.py;0;4
-FILE_NAME_7=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fcore%2Fbackup.py;0;4
+current_page=26
+FILE_NAME_0=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Futils%2Fvalidation.py;0;4
+FILE_NAME_1=327;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Futils%2Flogging.py;0;4
+FILE_NAME_2=2637;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2Fbase.py;0;4
+FILE_NAME_3=678;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fcore%2Fsecurity.py;0;4
+FILE_NAME_4=5020;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fcore%2Fbackup.py;0;4
+FILE_NAME_5=3519;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2Fsqlite.py;0;4
+FILE_NAME_6=2523;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2Fpostgres.py;0;4
+FILE_NAME_7=4775;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2Fmysql.py;0;4
+FILE_NAME_8=905;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2F__init__.py;0;4
+FILE_NAME_9=3731;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fexamples%2Fbasic_backups.py;0;4
+FILE_NAME_10=6723;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fexamples%2Frestore_example.py;0;4
+FILE_NAME_11=2541;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Ftests%2Ftest_handlers%2Ftest_mysql.py;0;4
+FILE_NAME_12=1471;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fhandlers%2Fmongodb.py;0;4
+FILE_NAME_13=3963;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fcore%2Frestore.py;0;4
+FILE_NAME_14=4425;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Fcli.py;0;4
+FILE_NAME_15=2321;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase_cli%2Fdb_backup_cli.py;0;4
+FILE_NAME_16=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Ftests%2Ftest_backup.py;0;4
+FILE_NAME_17=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Ftests%2Ftest_cli.py;0;4
+FILE_NAME_18=1742;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Ftests%2Ftest_restore.py;0;4
+FILE_NAME_19=2700;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2FDatabase%2Ftests%2Ftest_security.py;0;4
+FILE_NAME_20=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Fadmin.py;0;4
+FILE_NAME_21=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Fapps.py;0;4
+FILE_NAME_22=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Fmodels.py;0;4
+FILE_NAME_23=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Fserializers.py;0;4
+FILE_NAME_24=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Fservices.py;0;4
+FILE_NAME_25=0;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Ftests.py;0;4
+FILE_NAME_26=655;Python;0;EUTF-8;1;1;0;%2Fhome%2Frhoone%2FDesktop%2Fdev%2Frapide%2Fflash%2Furls.py;0;4
 
 [VTE]
 last_dir=/home/rhoone

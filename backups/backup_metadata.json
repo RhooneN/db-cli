@@ -1,0 +1,36 @@
+{
+  "backups/20260413_184438.dump": {
+    "type": "full",
+    "timestamp": "2026-04-13T18:44:38.591506",
+    "checksum": "8b6908543ec0d1986b9a6f8efb33a41cd6fb99dd65e749cdd4d03b2323d6ddfd",
+    "file": "backups/20260413_184438.dump"
+  },
+  "backups/20260413_233246.dump": {
+    "type": "full",
+    "timestamp": "2026-04-13T23:32:46.750777",
+    "checksum": "6a8e7483ee60e92482d47b5ef515b084fde8f1d8803ef9617ac94c143b686e88",
+    "file": "backups/20260413_233246.dump",
+    "db_type": "postgres"
+  },
+  "backups/20260413_233312.sql": {
+    "type": "full",
+    "timestamp": "2026-04-13T23:33:12.535488",
+    "checksum": "6155dea9232f69c7321ab61448ee2bcca9573b4399649c89835520bbda74e455",
+    "file": "backups/20260413_233312.sql",
+    "db_type": "mysql"
+  },
+  "backups/20260414_170811.sql.gz": {
+    "type": "full",
+    "timestamp": "2026-04-14T17:08:11.576505",
+    "checksum": "afb14320af5467b09eeaccc3c8d616d62cc2c5eb4787b9bdf4dacc9e42393db9",
+    "file": "backups/20260414_170811.sql.gz",
+    "db_type": "mysql"
+  },
+  "backups/20260414_172757.db.gz": {
+    "type": "full",
+    "timestamp": "2026-04-14T17:27:57.412896",
+    "checksum": "dfa122e8856a06bf85c70f68066f91a9836d724b2991c45de4cba55469e37bd0",
+    "file": "backups/20260414_172757.db.gz",
+    "db_type": "sqlite"
+  }
+}

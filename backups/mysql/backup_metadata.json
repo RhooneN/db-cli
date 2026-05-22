@@ -1,0 +1,72 @@
+{
+  "backups/mysql/20260411_110416": {
+    "type": "full",
+    "timestamp": "2026-04-11T11:04:16.792533",
+    "checksum": "11889be0c5735900ab9c60b14dfb7c5155db2d595f3bd08dcb7ce9f167404c79"
+  },
+  "backups/mysql/20260411_113556": {
+    "type": "full",
+    "timestamp": "2026-04-11T11:35:56.787104",
+    "checksum": "c8136a85e8561384b15ce71f73c870fb4a19202ff4f95c0297286efa2d8890ee"
+  },
+  "backups/mysql/20260412_072828": {
+    "type": "full",
+    "timestamp": "2026-04-12T07:28:28.187756",
+    "checksum": "5a1876051cd1d97e697c555c7f3954df2f61544ce4016c94a14f0865eea6cb4b"
+  },
+  "backups/mysql/20260413_085448.sql": {
+    "type": "full",
+    "timestamp": "2026-04-13T08:54:48.757062",
+    "checksum": "fb69a87329712b842205b1765e591e822b832a5c16d0d3d021701f3fd738a908",
+    "file": "backups/mysql/20260413_085448.sql"
+  },
+  "backups/mysql/20260413_234457.sql": {
+    "type": "full",
+    "timestamp": "2026-04-13T23:44:57.823676",
+    "checksum": "b06a830ceed8248cec91fc87cced635c8464b6f55eb0059c6e0c50f13d303490",
+    "file": "backups/mysql/20260413_234457.sql",
+    "db_type": "mysql"
+  },
+  "backups/mysql/20260414_115726.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T11:57:26.693164",
+    "checksum": "44b7be23d22e0c7e7f516681ca38b408e425e4494eaf41cafb9574a20c33bf98",
+    "file": "backups/mysql/20260414_115726.sql",
+    "db_type": "mysql"
+  },
+  "backups/mysql/20260414_115921.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T11:59:21.556434",
+    "checksum": "861b9729e7b2b951309fcd90c0e02daf478e93fe79ec8519f7136ecbbc45300a",
+    "file": "backups/mysql/20260414_115921.sql",
+    "db_type": "mysql"
+  },
+  "backups/mysql/20260414_120015.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T12:00:15.991409",
+    "checksum": "13e34c9828657fdbc5ceabe7d13c398dffb35b00c9208e143eca9e29acec17c9",
+    "file": "backups/mysql/20260414_120015.sql",
+    "db_type": "mysql"
+  },
+  "backups/mysql/20260414_133707.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:37:07.177128",
+    "checksum": "37c78b6b3a8a15573062addf2655268b1213c02ad322cd08613c39365cd1ce11",
+    "file": "backups/mysql/20260414_133707.sql",
+    "db_type": "mysql"
+  },
+  "backups/mysql/20260414_135523.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:55:23.777232",
+    "checksum": "0c79e63315d518bff109e158af47234734e4d0283fa1f9d850587f027aa97917",
+    "file": "backups/mysql/20260414_135523.sql",
+    "db_type": "mysql"
+  },
+  "backups/mysql/20260414_154519.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T15:45:19.909240",
+    "checksum": "028e9514923e2fcd33b3d33ca0d46efbf552a72183d3221d64a34f95c07a5d72",
+    "file": "backups/mysql/20260414_154519.sql",
+    "db_type": "mysql"
+  }
+}

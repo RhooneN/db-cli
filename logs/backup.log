@@ -1,0 +1,30 @@
+2026-04-08 11:50:46,352 - INFO - Backup successful: backups/test.db_backup_20260408115046.db
+2026-04-08 11:50:46,375 - INFO - Backup compressed: backups/test.db_backup_20260408115046.db.gz
+2026-04-08 11:51:04,727 - INFO - Backup successful: backups/test.db_backup_20260408115104.db
+2026-04-09 15:01:10,619 - INFO - Backup successful: backups/rhoonedb_backup_20260409150108.sql
+2026-04-09 15:01:10,678 - INFO - Backup compressed: backups/rhoonedb_backup_20260409150108.sql.gz
+2026-04-09 15:01:29,230 - ERROR - Backup failed: Command 'PGPASSWORD=abcd1234@ pg_dump -h localhost -U rhoone -d rhooned -F c -f backups/rhooned_backup_20260409150129.sql' returned non-zero exit status 1.
+2026-04-09 15:01:45,451 - ERROR - Backup failed: Command 'PGPASSWORD=abcd1234 pg_dump -h localhost -U rhoone -d rhoonedb -F c -f backups/rhoonedb_backup_20260409150145.sql' returned non-zero exit status 1.
+2026-04-09 15:02:03,815 - ERROR - Backup failed: Command 'PGPASSWORD=abcd1234@ pg_dump -h localhost -U rhoonee -d rhoonedb -F c -f backups/rhoonedb_backup_20260409150203.sql' returned non-zero exit status 1.
+2026-04-09 15:32:14,135 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ pg_restore -h localhost -U rhoone -d rhoonedb -F c /home/rhoone/Desktop/dev/Database/backups/rhoonedb_backup_20260409150203.sql' returned non-zero exit status 1.
+2026-04-09 15:33:24,260 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ pg_restore -h localhost -U rhoone -d rhoonedb -F c /home/rhoone/Desktop/dev/Database/backups/"rhoonedb_backup_20260409150203.sql"' returned non-zero exit status 1.
+2026-04-09 15:34:22,160 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ pg_restore -h localhost -U rhoone -d rhoonedb -F c backups/rhoonedb_backup_20260409150203.sql' returned non-zero exit status 1.
+2026-04-09 15:34:36,072 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ pg_restore -h localhost -U rhoone -d rhoonedb -F c backups/"rhoonedb_backup_20260409150203.sql"' returned non-zero exit status 1.
+2026-04-09 15:53:37,430 - INFO - Restore successful: backups/"rhoonedb_backup_20260409150203.sql"
+2026-04-09 15:54:21,255 - INFO - Restore successful: backups/"rhoonedb_backup_20260409150203.sql"
+2026-04-09 15:55:23,888 - INFO - Restore successful: backups/rhoonedb_backup_20260409150203.sql
+2026-04-09 16:08:10,961 - INFO - Restore successful: backups/rhoonedb_backup_20260409150203.sql
+2026-04-09 17:04:13,871 - INFO - Restore successful: backups/rhoonedb_backup_20260409150203.sql
+2026-04-09 17:04:47,438 - ERROR - Backup failed: Command 'PGPASSWORD=abcd1234@ pg_dump -h localhost -U rhoonee -d rhoonedb -F c -f backups/rhoonedb_backup_20260409170447.sql' returned non-zero exit status 1.
+2026-04-09 17:04:59,944 - ERROR - Backup failed: Command 'PGPASSWORD=abcd1234@ pg_dump -h localhost -U rhoone -d rhoonedb -F c -f backups/rhoonedb_backup_20260409170459.sql' returned non-zero exit status 1.
+2026-04-09 17:15:37,829 - INFO - Backup successful: backups/rhoonedb_backup_20260409171537.sql
+2026-04-09 17:18:40,795 - INFO - Restore successful: backups/rhoonedb_backup_20260409171537.sql
+2026-04-09 17:26:31,376 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ psql -h localhost -U rhoone -d rhoonedb -f backups/file.sql' returned non-zero exit status 1.
+2026-04-09 17:27:12,152 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ psql -h localhost -U rhoone -d rhoonedb -f backups/rhoonedb_backup_20260409171537.sql' returned non-zero exit status 1.
+2026-04-09 17:27:43,833 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ pg_restore -h localhost -U rhoone -d rhoonedb -f backups/rhoonedb_backup_20260409171537.sql' returned non-zero exit status 1.
+2026-04-10 06:46:59,017 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ pg_restore -h localhost -U rhoone -d rhoonedb -f backups/rhoonedb_backup_20260409171537.sql' returned non-zero exit status 1.
+2026-04-10 06:51:36,659 - ERROR - Restore failed: Command 'PGPASSWORD=abcd1234@ psql -h localhost -U rhoone -d rhoonedb -f backups/rhoonedb_backup_20260409171537.sql' returned non-zero exit status 1.
+2026-04-10 07:07:08,824 - INFO - Backup successful: backups/rhoonedb_backup_20260410070706
+2026-04-10 07:13:06,907 - INFO - Backup successful: backups/rhoonedb_backup_20260410071306.sql
+2026-04-10 07:13:40,870 - INFO - Restore successful: backups/rhoonedb_backup_20260410071306.sql
+2026-04-10 12:24:41,432 - INFO - Backup successful: backups/rhoonedb_backup_20260410122440.sql

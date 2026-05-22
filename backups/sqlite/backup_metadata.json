@@ -1,0 +1,52 @@
+{
+  "backups/sqlite/20260411_110417": {
+    "type": "full",
+    "timestamp": "2026-04-11T11:04:17.831256",
+    "checksum": "9ed651af2ad4831944cbd4ffed1a8140860cc927dc7d6e6d739aca2c8b985fd2"
+  },
+  "backups/sqlite/20260411_113600": {
+    "type": "full",
+    "timestamp": "2026-04-11T11:36:00.297650",
+    "checksum": "9ed651af2ad4831944cbd4ffed1a8140860cc927dc7d6e6d739aca2c8b985fd2"
+  },
+  "backups/sqlite/20260412_072832": {
+    "type": "full",
+    "timestamp": "2026-04-12T07:28:32.563291",
+    "checksum": "9ed651af2ad4831944cbd4ffed1a8140860cc927dc7d6e6d739aca2c8b985fd2"
+  },
+  "backups/sqlite/20260414_133645": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:36:45.895896",
+    "checksum": "6685953502d98487642edd4c89c947b3057cebdb027347f3ca07436f5cb6e06a",
+    "file": "backups/sqlite/20260414_133645",
+    "db_type": "sqlite"
+  },
+  "backups/sqlite/20260414_134130.db": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:41:30.046217",
+    "checksum": "1adaa9c9afa4a4e756558a7a2de5f44815f50e6e69e3eebbcb00815e57b540ca",
+    "file": "backups/sqlite/20260414_134130.db",
+    "db_type": "sqlite"
+  },
+  "backups/sqlite/20260414_134233.db": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:42:33.585470",
+    "checksum": "1dbbc6d0a3d0d74a9cdd7cf484225f11953074e1d9676b4a3b3d01cb65e83b4a",
+    "file": "backups/sqlite/20260414_134233.db",
+    "db_type": "sqlite"
+  },
+  "backups/sqlite/20260414_135524.db": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:55:24.246413",
+    "checksum": "9ed651af2ad4831944cbd4ffed1a8140860cc927dc7d6e6d739aca2c8b985fd2",
+    "file": "backups/sqlite/20260414_135524.db",
+    "db_type": "sqlite"
+  },
+  "backups/sqlite/20260414_154521.db": {
+    "type": "full",
+    "timestamp": "2026-04-14T15:45:21.957555",
+    "checksum": "9ed651af2ad4831944cbd4ffed1a8140860cc927dc7d6e6d739aca2c8b985fd2",
+    "file": "backups/sqlite/20260414_154521.db",
+    "db_type": "sqlite"
+  }
+}

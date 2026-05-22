@@ -1,0 +1,16 @@
+{
+  "backups/rhoonedb/20260414_135524.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T13:55:24.439429",
+    "checksum": "0c79e63315d518bff109e158af47234734e4d0283fa1f9d850587f027aa97917",
+    "file": "backups/rhoonedb/20260414_135524.sql",
+    "db_type": "mysql"
+  },
+  "backups/rhoonedb/20260414_154522.sql": {
+    "type": "full",
+    "timestamp": "2026-04-14T15:45:22.066697",
+    "checksum": "5ff471c790e14a8ec6bb782cb47b4b2c83c7b02423f425dd6d20caeb50e73da2",
+    "file": "backups/rhoonedb/20260414_154522.sql",
+    "db_type": "mysql"
+  }
+}
